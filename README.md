@@ -4,14 +4,11 @@ AI engineer focused on agent systems, AI security and real-time video. I take pr
 
 ## Selected work
 
-**AI Command Center: multi-agent AI red teaming** · [RedTeamSkynet.com](https://redteamskynet.com)
+**[AI Command Center](https://github.com/VillainBoutique-com/ai-command-center-showcase): multi-agent AI red teaming** · [RedTeamSkynet.com](https://redteamskynet.com)
 Sends one task to many local and hosted models side by side, ranks the results and evolves the best agents. Sold as a pay-per-use service for authorized security testing. Safety runs on the server: target scoping, SSRF fencing, proof-of-control before any write, and a hash-chained audit log. 12 days from first commit to production. Node.js with zero third-party dependencies, Docker, GitHub Actions, RunPod GPUs that exist only during a paid run.
 
-**TrapCult.TV: 24/7 live broadcast channel** · [trapcult.tv](https://trapcult.tv)
+**[TrapCult.TV](https://github.com/VillainBoutique-com/trapcult-tv-showcase): 24/7 live broadcast channel** · [trapcult.tv](https://trapcult.tv)
 A synchronized linear channel where every viewer sees the same frame at the same moment. Run from Trap Cult Controller, a desktop broadcast switcher I built in Electron: decks, transitions, lower thirds, audio mixer and recording. Guests stream in from OBS over RTMP; viewers watch over HLS.
-
-**KillCalculator.com: privacy-first geospatial calculator** · [live](https://killcalculator.com)
-Returns range, bearing in degrees and NATO mils, elevation delta and live weather for any two points entered as lat/lon, MGRS or range/azimuth. Everything runs client-side, including the AI (WebLLM). No coordinate logging. Next.js and TypeScript.
 
 **[Warfare Survival Suite](https://github.com/VillainBoutique-com/warfare-survival-suite): RF awareness toolkit**
 HackRF tools for spectrum sweeps, jammer detection and GPS L1/L2 spoofing detection, plus a Flipper Zero Sub-GHz drone-link detector written in C.
