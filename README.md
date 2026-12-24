@@ -11,16 +11,16 @@ Sends one task to many local and hosted models side by side, ranks the results a
 A synchronized linear channel where every viewer sees the same frame at the same moment. Run from Trap Cult Controller, a desktop broadcast switcher I built in Electron: decks, transitions, lower thirds, audio mixer and recording. Guests stream in from OBS over RTMP; viewers watch over HLS.
 
 **[Warfare Survival Suite](https://github.com/VillainBoutique-com/warfare-survival-suite): RF awareness toolkit**
-HackRF tools for spectrum sweeps, jammer detection and GPS L1/L2 spoofing detection, plus a Flipper Zero Sub-GHz drone-link detector written in C.
+Early prototype. A HackRF spectrum analyzer with peak hold, interface prototypes for signal tracking and jammer scoring that run on simulated data, and Flipper Zero apps written in C.
 
 **[PGPaste](https://github.com/VillainBoutique-com/pgp-for-phones): OpenPGP for any messaging app**
 Native Android (Kotlin) and iOS (Swift) apps. Encrypt or decrypt from the text-selection menu, with keys linked to phone contacts. GPL-3.0.
 
 **[Bug Finder](https://github.com/VillainBoutique-com/bug-finder): counter-surveillance sweep for Flipper Zero**
-A C app that sweeps Sub-GHz RF, Bluetooth LE, NFC and infrared for hidden transmitters and cameras, with threat-level alerts and a unified hit log.
+A C app that sweeps Sub-GHz RF, NFC and infrared for possible hidden transmitters, with threat-level alerts and a unified hit log. Bluetooth scanning is unfinished.
 
 **[Hacked Phone Analyzer](https://github.com/VillainBoutique-com/hacked-phone-analyzer): iOS compromise triage**
-Checks encrypted iPhone backups against about 6,900 indicators of compromise (STIX2 and YARA) and packages the findings for law-enforcement referral.
+Checks encrypted iPhone backups against about 6,900 indicators of compromise (STIX2 files and plain-text lists) and packages the findings for law-enforcement referral.
 
 ## Stack
 
